@@ -39,17 +39,17 @@ chmod 400 devops-kp.pem
 
 **Possible reasons:**
 
--Incorrect private key.
--Incorrect username.
--Public key not authorized on the instance.
+- Incorrect private key.
+- Incorrect username.
+- Public key not authorized on the instance.
 ## Connection Timed Out
 
 **Possible reasons:**
 
-Security Group does not allow SSH.
-Incorrect IP address.
-Network connectivity issue.
-Firewall or routing restrictions.
+- Security Group does not allow SSH.
+- Incorrect IP address.
+- Network connectivity issue.
+- Firewall or routing restrictions.
 
 ## Unprotected Private Key File
 
