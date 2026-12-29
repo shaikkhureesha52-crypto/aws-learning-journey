@@ -32,17 +32,17 @@ chmod 400 devops-kp.pem
 - **Amazon Linux Username:** ec2-user
 - **Ubuntu Username:** ubuntu
 - **Private Key:** devops-kp.pem
+---
 
-
-#Common SSH Errors
-##Permission Denied (publickey)
+# Common SSH Errors
+## Permission Denied (publickey)
 
 **Possible reasons:**
 
 -Incorrect private key.
 -Incorrect username.
 -Public key not authorized on the instance.
-##Connection Timed Out
+## Connection Timed Out
 
 **Possible reasons:**
 
@@ -51,7 +51,7 @@ Incorrect IP address.
 Network connectivity issue.
 Firewall or routing restrictions.
 
-##Unprotected Private Key File
+## Unprotected Private Key File
 
 This error occurs when private key file permissions are too open.
 ```bash
