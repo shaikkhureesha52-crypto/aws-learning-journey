@@ -1,0 +1,14 @@
+## SSH Connection to Amazon Linux
+
+```bash
+ssh -i devops-kp.pem ec2-user@PUBLIC_IP
+
+## SSH Connection to ubuntu
+
+```bash
+ssh -i devops-kp.pem ubuntu@PUBLIC_IP
+
+## Set Private Key Permissions
+
+```for Linux
+chmod 400 devops-kp.pem
