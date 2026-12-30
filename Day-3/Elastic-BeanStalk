@@ -1,0 +1,248 @@
+# AWS Elastic Beanstalk
+
+AWS Elastic Beanstalk is a managed AWS service used to deploy,
+manage, and scale web applications without manually configuring
+the underlying infrastructure.
+
+Developers focus on writing application code while Elastic Beanstalk
+handles infrastructure provisioning, application deployment,
+load balancing, scaling, and health monitoring.
+
+---
+
+## 2. Key Features
+
+### Automated Deployment
+Deploy applications by uploading application source code.
+
+### Infrastructure Management
+Automatically provisions and configures AWS resources required
+to run applications.
+
+### Auto Scaling
+Adjusts application capacity based on configured scaling policies.
+
+### Load Balancing
+Distributes incoming application traffic across multiple instances
+when load balancing is configured.
+
+### Health Monitoring
+Monitors application and environment health.
+
+### Application Version Management
+Supports deploying and managing different application versions.
+
+---
+
+## 3. Supported Programming Languages
+
+Elastic Beanstalk supports:
+
+- Java
+- Python
+- Node.js
+- PHP
+- .NET
+- Ruby
+- Go
+- Docker
+
+---
+
+## 4. Important Elastic Beanstalk Components
+
+### Application
+
+An application is a logical collection of Elastic Beanstalk
+components, including environments and application versions.
+
+### Application Version
+
+An application version represents a specific version of
+application code that can be deployed to an environment.
+
+### Environment
+
+An environment is a collection of AWS resources running
+a particular application version.
+
+### Environment Configuration
+
+Defines how the application environment operates.
+
+Examples:
+
+- Instance configuration
+- Networking
+- Scaling settings
+- Load balancing
+- Environment variables
+
+### Platform
+
+A platform provides the operating system, runtime,
+web server, and components required to run an application.
+
+---
+
+## 5. How Elastic Beanstalk Works
+
+### Step 1: Develop Application
+
+Create a web application using a supported programming language.
+
+Example:
+
+Python Flask application.
+
+### Step 2: Create Elastic Beanstalk Application
+
+Create an application in the Elastic Beanstalk console.
+
+### Step 3: Configure Environment
+
+Choose the platform and configure the required environment settings.
+
+### Step 4: Upload Application Code
+
+Upload the application source bundle.
+
+### Step 5: Deploy Application
+
+Elastic Beanstalk provisions the required AWS resources
+and deploys the application.
+
+### Step 6: Monitor Application
+
+Monitor application health, events, and environment status.
+
+### Step 7: Update Application
+
+Deploy new application versions when required.
+
+---
+
+## 6. Elastic Beanstalk Architecture
+
+Example architecture for a load-balanced EC2-based environment:
+
+User
+  |
+  v
+Application Load Balancer
+  |
+  v
+Auto Scaling Group
+  |
+  |---- EC2 Instance 1
+  |
+  |---- EC2 Instance 2
+  |
+  |---- EC2 Instance 3
+  |
+  v
+Application
+
+Note: The actual architecture depends on the selected
+Elastic Beanstalk mode and environment configuration.
+
+---
+
+## 7. Elastic Beanstalk Deployment Modes
+
+### Standard Mode
+
+- Runs applications on Amazon EC2.
+- Supports managed application platforms.
+- Suitable for traditional web application deployments.
+
+### Cluster Mode
+
+- Runs containerized applications using Amazon EKS.
+- Supports container-based application deployment.
+- Provides Kubernetes-based infrastructure management.
+
+---
+
+## 8. Real-World Use Case
+
+### Scenario: Deploying a Python Web Application
+
+A company develops a web application using Python Flask.
+
+The company needs to:
+
+- Deploy the application.
+- Manage application servers.
+- Handle increasing user traffic.
+- Monitor application health.
+- Deploy updated application versions.
+
+### Solution
+
+Use AWS Elastic Beanstalk.
+
+Deployment process:
+
+1. Develop the Python Flask application.
+2. Create an Elastic Beanstalk application.
+3. Select a supported Python platform.
+4. Configure the environment.
+5. Upload the application code.
+6. Deploy the application.
+7. Configure scaling and monitoring.
+8. Access the deployed application through its environment URL.
+
+### Benefits
+
+- Simplifies deployment.
+- Reduces infrastructure management.
+- Supports application scaling.
+- Provides health monitoring.
+- Simplifies application updates.
+
+---
+
+## 9. Elastic Beanstalk vs Amazon EC2
+
+| Feature | Elastic Beanstalk | Amazon EC2 |
+|---------|-------------------|------------|
+| Service Type | Managed application deployment | Virtual computing service |
+| Infrastructure Setup | Automated | User-managed |
+| Application Deployment | Managed deployment workflow | User-configured |
+| Auto Scaling | Integrated configuration | Configured separately |
+| Load Balancing | Integrated configuration | Configured separately |
+| Server Control | Access to underlying resources | Direct control |
+| Primary Use | Application deployment | General-purpose computing |
+
+---
+
+## 10. Advantages
+
+- Simplifies web application deployment.
+- Reduces manual infrastructure configuration.
+- Supports multiple programming languages.
+- Integrates with AWS services.
+- Supports automatic scaling.
+- Provides application monitoring.
+- Supports application version management.
+
+---
+
+## 11. Limitations
+
+- Less suitable when complete infrastructure customization is required.
+- Applications must follow supported deployment configurations.
+- Troubleshooting may require knowledge of underlying AWS resources.
+- Underlying infrastructure resources incur charges.
+
+---
+
+## 12. Pricing
+
+Elastic Beanstalk does not have an additional service charge.
+
+Users pay for the underlying AWS resources consumed by their applications.
+
+
+
